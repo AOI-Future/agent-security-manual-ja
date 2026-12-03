@@ -2,7 +2,7 @@
 
 自律型（ツールを使う）AIエージェントの脅威・コントロール・検証可能な保証を扱う、生きたマニュアル。エンジニア、セキュリティアーキテクト、そしてエージェントの出荷を承認（サインオフ）しなければならない人々のために書かれている。
 
-本リポジトリは、英語版 [AI Agent Security: A Field Manual](https://github.com/AOI-Future/agent-security-manual) の**日本語版のソース**であり、Leanpub の GitHub 同期で公開される。内容は英語版と1対1対応であり、日本語版独自の加筆はない。有償の実行レイヤー（検証キット）は別リポジトリで管理される。
+本リポジトリは、英語版 [AI Agent Security: A Field Manual](https://github.com/AOI-Future/agent-security-manual) の**日本語版のソース**であり、Leanpub の GitHub 同期で公開される（現行は改訂版 2026-12-03、推奨価格 $5・最低 $0）。内容は英語版と1対1対応であり、日本語版独自の加筆はない。有償の実行レイヤー（検証キット）は別リポジトリで管理される。
 
 - 日本語版（Leanpub）: <https://leanpub.com/agent-security-ja>
 - 英語版（Leanpub）: <https://leanpub.com/agent-security>
@@ -50,7 +50,7 @@ Leanpub は `manuscript/Book.txt` を読んで書籍を組み立て、`manuscrip
 
 ## ステータス
 
-第1版、生きた文書。現在の改訂と正誤表の運用は `manuscript/changelog.md` を参照。
+改訂版（2026-12-03）、生きた文書。Leanpub での価格は推奨 $5（最低 $0）。現在の改訂と正誤表の運用は `manuscript/changelog.md` を参照。
 
 ---
 

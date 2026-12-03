@@ -18,11 +18,13 @@
 
 **OWASP GenAI / LLM Top 10** — LLM01 のプロンプトインジェクション項目と、より広範な GenAI セキュリティプロジェクトは、インジェクション、RAGポイズニング、ツール濫用という脅威クラスの標準的な語彙を提供する。*TH-01、TH-02、TH-03、TH-04、および CT-07 の基礎。*
 
+**OWASP Top 10 for Agentic Applications（2026年版、2025年12月9日公開）** — OWASP GenAI Security Project の Agentic Security Initiative がまとめた[リスト](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/)は、エージェント固有のリスクを10の分類として挙げる。ASI01 Agent Goal Hijack（エージェントの目標乗っ取り）から ASI10 Rogue Agents（暴走エージェント）までである。エージェントのリスクを語る共通語として最も広く共有されるようになったため、付録Aにこのリストから本書の脅威クラスへの対応表を収めた。対応表のための外部の参照点として用いるものであり、いかなる SHALL の出典でもない。*TH-01..TH-10 の対応表の参照先。付録A を参照。*
+
 **MITRE ATLAS および CWE** — ATLAS は、AIシステムに対する敵対的戦術の知識ベースを提供し、攻撃者の手法と評価回避によって脅威を整理するための参照となる。CWE は、チェック時点と使用時点の競合（TOCTOU）などの失敗クラスについて、確立されたソフトウェアセキュリティの語彙を提供する。同じ古典的な特性がエージェントのアクション境界に現れる場合に役立つ。*脅威分類、CT-11、および REQ-071 の確定時再認可の根拠となる。*
 
 **CSA（Cloud Security Alliance）— MAESTRO** — エージェント型AIの脅威モデリングフレームワーク。マルチエージェント要件の背後にある委譲と信頼継承の分析の参照資料である。*TH-06 と、委譲時に権限を狭める規則の基礎。*
 
-**MCP 仕様および EMA 標準** — Model Context Protocol の仕様（認可モデルを含む）と Enterprise-Managed Authorization は、エージェントのツールアクセス、リソースをスコープとする認可、エンタープライズポリシーの統合について、プロトコルレベルの構造を提供する。これらは一次資料だが変化している。コンプライアンスを主張する前に、現行の仕組みを最新の仕様で再確認する必要がある。*CT-14 と MCP 要件（REQ-050、REQ-014）の基礎。*
+**MCP 仕様および EMA 拡張** — [Model Context Protocol の仕様](https://modelcontextprotocol.io/specification/2026-07-28/changelog)（現行の改訂版は 2026-07-28、認可モデルを含む）と [Enterprise-Managed Authorization 拡張](https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization)（2026年6月から安定版、IETF OAuth のドラフト ID-JAG に基づく）は、エージェントのツールアクセス、リソースをスコープとする認可、発行者の検証、エンタープライズポリシーの統合について、プロトコルレベルの構造を提供する。これらは一次資料だが変化している。とりわけ ID-JAG はまだドラフトであり、実装によって追従しているリビジョンが不揃いである。コンプライアンスを主張する前に、現行の仕組みを最新の仕様で再確認する必要がある。*CT-14 と MCP 要件（REQ-050、REQ-014）の基礎。*
 
 ## ベンダーによる一次開示
 
